@@ -16,6 +16,11 @@ venv/
 *.swp
 *.swo
 
+# Source files (kept local only)
+main.py
+ui.py
+folders.py
+
 # OS
 .DS_Store
 Thumbs.db
